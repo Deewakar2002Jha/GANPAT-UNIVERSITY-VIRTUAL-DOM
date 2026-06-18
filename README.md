@@ -1,5 +1,19 @@
 # ⚛️ ReactViz — Virtual DOM & Reconciliation Algorithm Demo
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge)](https://guni-virtual-dom.netlify.app/)
+[![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge\&logo=react)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-Build_Tool-purple?style=for-the-badge\&logo=vite)](https://vitejs.dev/)
+
+> An interactive classroom animation tool for teaching React internals.
+> Built for BCA / CS students studying React Unit 1.
+
+### 🌐 Live Demo
+
+👉 **https://guni-virtual-dom.netlify.app/**
+
+
+# ⚛️ ReactViz — Virtual DOM & Reconciliation Algorithm Demo
+
 > An interactive classroom animation tool for teaching React internals.
 > Built for BCA / CS students studying React Unit 1.
 
